@@ -1,7 +1,16 @@
 <script setup lang="ts">
 /** 403 无权访问 */
 import { useRouter } from 'vue-router'
+import { useMenu } from '@/composables/useMenu'
 const router = useRouter()
+const { firstAccessiblePath } = useMenu()
+
+/** 回到当前角色第一个可访问的页面，避免硬编码 /dashboard 导致再次 403 */
+const goHome = () => {
+  const target = firstAccessiblePath.value
+  // 不要兜底到 "/"：会再次触发守卫的权限判断，可能又回到 403
+  router.push(target || '/login')
+}
 </script>
 
 <template>
@@ -14,7 +23,7 @@ const router = useRouter()
       如需使用，请联系系统管理员为你的角色分配相应权限。
     </p>
     <div class="error-page__actions">
-      <ElButton type="primary" @click="router.push('/dashboard')">返回首页</ElButton>
+      <ElButton type="primary" @click="goHome">返回首页</ElButton>
       <ElButton @click="router.back()">返回上一页</ElButton>
     </div>
   </div>

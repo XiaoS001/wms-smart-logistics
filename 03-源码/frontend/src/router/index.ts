@@ -31,7 +31,10 @@ const routes: RouteRecordRaw[] = [
     // 标记 meta.layout 后，useMenu 会跳过它本身、把子项提升到顶层。
     path: '/',
     component: () => import('@/layout/index.vue'),
-    redirect: '/dashboard',
+    // 注意：这里不能写静态 redirect（如 redirect: '/dashboard'）。
+    // redirect 是在路由匹配阶段生效的，beforeEach 里拿到的 to.path 已是重定向目标；
+    // 而 /dashboard 需要 report:view 权限，非管理员会在看到守卫前就被替成
+    // /dashboard 再跳 403。角色落点统一交给守卫里 to.path === '/' 分支处理。
     meta: { layout: true },
     children: [
       {
