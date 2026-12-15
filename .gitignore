@@ -95,3 +95,6 @@ build/esbuild-tmp/
 
 # Java 诊断工具的编译产物（由 build/diag/CheckMapperXml.java 编译生成）
 build/diag/*.class
+
+# Office 预览/转换产生的临时目录
+.dsh-office-*/
