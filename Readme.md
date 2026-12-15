@@ -58,7 +58,7 @@
 | 层次 | 技术 |
 |---|---|
 | 后端 | JDK 8、Spring Boot 2.7.18、MyBatis-Plus 3.5.7、Druid、JWT |
-| 数据库 | MySQL 8.0，17 张表，utf8mb4 / InnoDB |
+| 数据库 | MySQL 8.0，18 张表，utf8mb4 / InnoDB |
 | 前端 | Vue 3、Vite、Element Plus、ECharts、Axios、Pinia |
 | 算法原型 | Python 3.12、NumPy、pandas、matplotlib |
 | 部署 | Maven、Docker（规划中） |
@@ -116,7 +116,7 @@ mysql -u root -p --port=3306 --protocol=TCP < 05-部署与运维/sql/01-schema.s
 mysql -u root -p --port=3306 --protocol=TCP < 05-部署与运维/sql/02-init-data.sql
 ```
 
-执行后应得到 17 张表、200 个货位、15 个示例商品。
+执行后应得到 18 张表、200 个货位、15 个示例商品。
 
 ### 6.3 配置本地数据库密码
 
@@ -199,7 +199,7 @@ git push origin main
 |---|---|
 | 项目准备（环境、目录、计划） | ✅ 完成 |
 | 算法内核（K1–K5）与第一版实验 | ✅ 完成 |
-| 数据库设计（17 张表 + 脚本） | ✅ 完成 |
+| 数据库设计（18 张表 + 脚本） | ✅ 完成 |
 | 算法设计说明书 | ✅ 完成 |
 | 数据库设计说明书 | ✅ 完成 |
 | 需求规格说明书 | ✅ 完成 |
