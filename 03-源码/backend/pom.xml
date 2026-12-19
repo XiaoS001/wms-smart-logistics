@@ -15,7 +15,7 @@
     <artifactId>wms</artifactId>
     <version>1.0.0</version>
     <name>wms</name>
-    <description>面向智慧物流的仓储管理系统 —— 货位分配与拣货路径优化</description>
+    <description>基于货位分配与拣货路径优化的仓储管理系统</description>
 
     <properties>
         <java.version>1.8</java.version>

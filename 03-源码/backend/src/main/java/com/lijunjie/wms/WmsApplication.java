@@ -7,7 +7,7 @@ import org.springframework.boot.autoconfigure.SpringBootApplication;
 /**
  * 仓储管理系统启动类。
  *
- * <p>课题：面向智慧物流的仓储管理系统设计与实现——以货位分配与拣货路径优化为核心</p>
+ * <p>课题：基于货位分配与拣货路径优化的仓储管理系统的设计与实现</p>
  *
  * <p>本系统在常规仓储业务功能之上，嵌入两类决策优化能力：</p>
  * <ol>

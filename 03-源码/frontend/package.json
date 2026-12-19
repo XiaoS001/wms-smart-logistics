@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
-  "description": "面向智慧物流的仓储管理系统 - 前端",
+  "description": "基于货位分配与拣货路径优化的仓储管理系统 - 前端",
   "engines": {
     "node": ">=18.0.0",
     "npm": ">=9.0.0"

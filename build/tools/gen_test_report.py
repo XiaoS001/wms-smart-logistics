@@ -165,14 +165,14 @@ st.font.size = Pt(12)
 st.element.rPr.rFonts.set(qn("w:eastAsia"), SONG)
 
 p = doc.add_paragraph(); set_para(p, indent_chars=0, before_lines=1, after_lines=0.5, align=WD_ALIGN_PARAGRAPH.CENTER)
-set_run_font(p.add_run("面向智慧物流的仓储管理系统"), cn_font=HEI, size_pt=16, bold=True)
+set_run_font(p.add_run("基于货位分配与拣货路径优化的仓储管理系统"), cn_font=HEI, size_pt=16, bold=True)
 p = doc.add_paragraph(); set_para(p, indent_chars=0, after_lines=1, align=WD_ALIGN_PARAGRAPH.CENTER)
 set_run_font(p.add_run("系统测试报告"), cn_font=HEI, size_pt=16, bold=True)
 
 T(doc, "表 0.1　文档信息", ["项目", "内容"],
   [["文档名称", "系统测试报告"], ["版本", "v1.0"],
    ["编制日期", time.strftime("%Y 年 %m 月 %d 日")],
-   ["被测系统", "面向智慧物流的仓储管理系统 v1.0"],
+   ["被测系统", "基于货位分配与拣货路径优化的仓储管理系统 v1.0"],
    ["测试类型", "功能测试、接口测试、业务场景测试、边界与异常测试"],
    ["用例总数", "%d 项" % total_cases],
    ["通过 / 失败", "%d / %d" % (total_passed, total_failed)],

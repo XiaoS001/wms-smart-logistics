@@ -94,7 +94,7 @@ onMounted(() => {
         </div>
         <h1 class="login__brand-title">智慧仓储管理系统</h1>
         <p class="login__brand-sub">
-          面向智慧物流的仓储管理系统设计与实现
+          基于货位分配与拣货路径优化的仓储管理系统的设计与实现
         </p>
         <p class="login__brand-desc">以货位分配与拣货路径优化为核心</p>
 

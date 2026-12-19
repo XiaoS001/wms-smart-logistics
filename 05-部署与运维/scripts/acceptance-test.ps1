@@ -629,7 +629,7 @@ $sb = New-Object System.Text.StringBuilder
 [void]$sb.AppendLine()
 [void]$sb.AppendLine("> 生成脚本：``05-部署与运维/scripts/acceptance-test.ps1``")
 [void]$sb.AppendLine("> 生成时间：" + (Get-Date).ToString('yyyy-MM-dd HH:mm:ss'))
-[void]$sb.AppendLine("> 验收对象：面向智慧物流的仓储管理系统（货位分配与拣货路径优化）")
+[void]$sb.AppendLine("> 验收对象：基于货位分配与拣货路径优化的仓储管理系统")
 [void]$sb.AppendLine()
 [void]$sb.AppendLine("## 验收结论")
 [void]$sb.AppendLine()

@@ -351,7 +351,7 @@ def main():
     st.element.rPr.rFonts.set(qn("w:eastAsia"), SONG)
 
     p = doc.add_paragraph(); set_para(p, indent_chars=0, before_lines=1, after_lines=0.5, align=WD_ALIGN_PARAGRAPH.CENTER)
-    set_run_font(p.add_run("面向智慧物流的仓储管理系统"), cn_font=HEI, size_pt=16, bold=True)
+    set_run_font(p.add_run("基于货位分配与拣货路径优化的仓储管理系统"), cn_font=HEI, size_pt=16, bold=True)
     p = doc.add_paragraph(); set_para(p, indent_chars=0, after_lines=1, align=WD_ALIGN_PARAGRAPH.CENTER)
     set_run_font(p.add_run("系统接口文档"), cn_font=HEI, size_pt=16, bold=True)
 

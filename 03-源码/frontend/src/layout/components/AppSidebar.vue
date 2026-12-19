@@ -87,7 +87,7 @@ const activeMenu = computed(() => {
     </ElScrollbar>
 
     <div v-show="!collapsed" class="sidebar__footer">
-      <span>面向智慧物流</span>
+      <span>货位分配 · 拣货路径优化</span>
       <span class="sidebar__footer-ver">v1.0.0</span>
     </div>
   </aside>

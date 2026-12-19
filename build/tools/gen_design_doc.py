@@ -201,7 +201,7 @@ st.font.size = Pt(12)
 st.element.rPr.rFonts.set(qn("w:eastAsia"), SONG)
 
 p = doc.add_paragraph(); set_para(p, indent_chars=0, before_lines=1, after_lines=0.5, align=WD_ALIGN_PARAGRAPH.CENTER)
-set_run_font(p.add_run("面向智慧物流的仓储管理系统"), cn_font=HEI, size_pt=16, bold=True)
+set_run_font(p.add_run("基于货位分配与拣货路径优化的仓储管理系统"), cn_font=HEI, size_pt=16, bold=True)
 p = doc.add_paragraph(); set_para(p, indent_chars=0, after_lines=1, align=WD_ALIGN_PARAGRAPH.CENTER)
 set_run_font(p.add_run("概要设计说明书"), cn_font=HEI, size_pt=16, bold=True)
 
@@ -220,7 +220,7 @@ T(doc, "表 0.1　文档信息", ["项目", "内容"],
 H(doc, "第一章　引言", 1)
 
 H(doc, "1.1　编写目的", 2)
-B(doc, "本文档依据《系统需求规格说明书》，给出面向智慧物流的仓储管理系统的概要设计，"
+B(doc, "本文档依据《系统需求规格说明书》，给出基于货位分配与拣货路径优化的仓储管理系统的概要设计，"
        "明确系统的总体结构、模块划分、核心组件职责、关键流程与部署方案，"
        "作为详细设计、编码实现与论文撰写的共同依据。")
 B(doc, "本文档不描述每个类与方法的实现细节，这些内容由《数据库设计说明书》、"

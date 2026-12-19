@@ -267,7 +267,7 @@ onMounted(loadAll)
       <div>
         <h1 class="dashboard__greeting">{{ userStore.displayName }}，欢迎回来</h1>
         <p class="dashboard__sub">
-          <span>{{ appStore.currentWarehouseName }} · 面向智慧物流的仓储管理系统</span>
+          <span>{{ appStore.currentWarehouseName }} · 基于货位分配与拣货路径优化的仓储管理系统</span>
           <span class="dashboard__sub-tag">以货位分配与拣货路径优化为核心</span>
         </p>
       </div>
